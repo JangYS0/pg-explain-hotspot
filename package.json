@@ -1,0 +1,26 @@
+{
+  "name": "pg-explain-hotspot",
+  "version": "1.0.0",
+  "description": "Zero-dependency PostgreSQL EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON) hotspot, filter-drop, and disk-spill analyzer CLI & ESM library.",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "pg-explain-hotspot": "./cli.mjs"
+  },
+  "keywords": [
+    "postgresql",
+    "postgres",
+    "explain-analyze",
+    "query-optimization",
+    "sql",
+    "flamegraph",
+    "database",
+    "performance"
+  ],
+  "homepage": "https://global-utils.com/en/sql-explain-visualizer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JangYS0/pg-explain-hotspot.git"
+  },
+  "license": "MIT"
+}
