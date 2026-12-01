@@ -22,5 +22,9 @@
     "type": "git",
     "url": "https://github.com/JangYS0/pg-explain-hotspot.git"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "author": "Yunseok Jang",
+  "scripts": {
+    "test": "node --test"
+  }
 }
